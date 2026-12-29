@@ -2,6 +2,8 @@
 
 **DayArc** is a visual daily planner that turns your day into a living sky. Watch the sun cross a semicircle arc from sunrise to sunset, watch the moon travel the same arc through the night, and see each task glow at its scheduled time.
 
+**Live Demo:** [https://day-arc.vercel.app](https://day-arc.vercel.app)
+
 Built as a Frontend Developer internship assignment using React, Vite, Tailwind CSS, SVG, and Motion.
 
 ---
